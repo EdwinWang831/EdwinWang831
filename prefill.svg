@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="148" viewBox="0 0 820 148" role="img" aria-labelledby="t d">
+<title id="t">Prefill for four questions about one document</title>
+<desc id="d">On the left, four independent rows of nine 64-token chunks plus 46 tokens each. On the right, four requests share nine chunks and compute only their tails independently.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#0f2131"/><stop offset="1" stop-color="#0b3031"/></linearGradient>
+  <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#90e9d9"/><stop offset="1" stop-color="#55bdaf"/></linearGradient>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".7" fill="#b9dad7" opacity=".14"/></pattern>
+</defs>
+<rect width="820" height="148" rx="12" fill="url(#bg)"/><rect width="820" height="148" rx="12" fill="url(#dots)"/>
+<path d="M409.5 21V127" stroke="#41606b"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" font-size="21" fill="#e7f4fb" font-weight="600">
+<text x="29" y="38">Separate</text><text x="440" y="38">Shared</text>
+<g text-anchor="end" font-weight="500"><text x="377" y="38">2,488 tokens</text><text x="788" y="38" fill="#99f3dd">760 tokens</text></g></g>
+<path d="M322 62H356M733 90.5C748 90.5 748 62 767 62" fill="none" stroke="#98b8bd" stroke-width="1.8"/>
+<rect x="30" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="63" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="96" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="129" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="162" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="195" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="228" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="261" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="294" y="56" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="356" y="56" width="21" height="12" rx="2.5" fill="#ffb27c"/>
+<rect x="767" y="56" width="21" height="12" rx="2.5" fill="#ffb27c"/>
+<path d="M322 81H356M733 90.5C748 90.5 748 81 767 81" fill="none" stroke="#98b8bd" stroke-width="1.8"/>
+<rect x="30" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="63" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="96" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="129" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="162" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="195" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="228" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="261" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="294" y="75" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="356" y="75" width="21" height="12" rx="2.5" fill="#ffb27c"/>
+<rect x="767" y="75" width="21" height="12" rx="2.5" fill="#ffb27c"/>
+<path d="M322 100H356M733 90.5C748 90.5 748 100 767 100" fill="none" stroke="#98b8bd" stroke-width="1.8"/>
+<rect x="30" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="63" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="96" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="129" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="162" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="195" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="228" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="261" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="294" y="94" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="356" y="94" width="21" height="12" rx="2.5" fill="#ffb27c"/>
+<rect x="767" y="94" width="21" height="12" rx="2.5" fill="#ffb27c"/>
+<path d="M322 119H356M733 90.5C748 90.5 748 119 767 119" fill="none" stroke="#98b8bd" stroke-width="1.8"/>
+<rect x="30" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="63" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="96" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="129" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="162" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="195" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="228" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="261" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="294" y="113" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="356" y="113" width="21" height="12" rx="2.5" fill="#ffb27c"/>
+<rect x="767" y="113" width="21" height="12" rx="2.5" fill="#ffb27c"/>
+<rect x="441" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="474" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="507" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="540" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="573" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="606" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="639" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="672" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+<rect x="705" y="84.5" width="29" height="12" rx="2.5" fill="url(#tile)"/>
+</svg>
